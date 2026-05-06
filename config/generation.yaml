@@ -1,0 +1,55 @@
+data:
+  path: data/test.parquet
+  prompt_key: prompt
+  data_source_key: data_source
+  data_source: null
+  reward_model_key: reward_model
+  n_samples: 1
+  output_path: ./results/
+  total_samples: null
+  start_idx: 0
+  math_mode: false
+  num_workers: 128
+  code_prompt_template: null
+
+model:
+  path: Qwen/Qwen3-32B
+  model_name: null
+  use_sglang: false
+  use_vllm: false
+  use_gptoss: false
+  dp_size: 1
+  tp_size: 8
+
+rollout:
+  temperature: 0.6
+  top_k: -1
+  top_p: 0.95
+  response_length: 32768
+  do_sample: True
+  n: 1
+  enable_thinking: true
+  reasoning_effort: medium
+  load_cache: false
+  seed: 1234
+
+verifier:
+  code_only: false
+  swiss_budget_multiplier: 3
+  # coverage_strategy options:
+  #   none, auto, round_robin, min_degree, random, swiss_parallel
+  #   caps      - CAPS-Core (dedup -> E0 elim -> E1 elim -> E2 finalist round-robin)
+  #   caps_xf   - CAPS with cross-family judge for E2 finals
+  #   caps_r    - CAPS with best-loser rescue after E2 finals
+  coverage_strategy: min_degree
+  round_robin_threshold: 6
+  min_degree: 2
+  use_pt: false
+  # CAPS-specific config
+  caps_finalist_count: 4              # number of finalists for E2 round-robin
+  caps_rescue_enabled: false          # CAPS-R: enable best-loser rescue
+  caps_rescue_margin: 0.2             # CAPS-R: rescue trigger threshold
+  caps_e2_format: wlt                 # "wlt" (Win/Loss/Tie+confidence) or "v1_rating" (1-10 scale)
+  caps_enable_dedup: true             # enable E0-based candidate clustering
+  caps_enable_evidence_cascade: true  # enable E0->E1->E2 progressive evidence
+  caps_skip_e0: auto                  # skip E0 stage: false, true, or "auto" (skip for code, keep for math)

@@ -1,0 +1,17 @@
+numpy
+polars
+pandas
+hydra-core
+omegaconf
+transformers
+sglang[all]>=0.4
+openai
+tqdm
+termcolor
+tabulate
+sympy
+math_verify
+pylatexenc
+huggingface_hub
+datasets
+torch

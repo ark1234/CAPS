@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Results and caches
+results/
+cache/
+*.pkl
+*.log
+logs/
+
+# Environment
+.env
+*.pem
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Hydra outputs
+outputs/
+multirun/
+local_results/
+results_summary.csv
+
+# Data (auto-downloaded; do not check in)
+data/*.parquet
+
+# Local model snapshots
+models/
