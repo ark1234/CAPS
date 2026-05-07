@@ -217,29 +217,7 @@ accordingly, so the same scripts run on 1 / 2 / 4 / 8 GPU machines.
 
 ---
 
-## Citing prior work
 
-CAPS builds on top of the **V1** pairwise self-verification framework:
-
-```bibtex
-@misc{singh2026v1unifyinggenerationselfverification,
-      title={$V_1$: Unifying Generation and Self-Verification for Parallel Reasoners},
-      author={Singh, Harman and Li, Xiuyu and Sareen, Kusha and Maheswaran, Monishwaran and Tan, Sijun and Wu, Xiaoxia and Wang, Junxiong and Ariyak, Alpay and Wu, Qingyang and Khaki, Samir and Tiwari, Rishabh and Lian, Long and Lu, Yucheng and Li, Boyi and Suhr, Alane and Athiwaratkun, Ben and Keutzer, Kurt},
-      year={2026},
-      eprint={2603.04304},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2603.04304},
-}
-```
-
-The pairwise baseline (`verify_pairwise.py`, `run_e2e_pairwise*.sh`) and the
-released benchmark parquets are taken from the V1 release. CAPS introduces
-the cascade (Axes 1–3), the W/L/T+confidence judge format, the E0/E1/E2
-prompt families, the dedup + rescue logic, and the CAPS-XF / CAPS-R
-variants — all in `eval/verify_caps.py` and `eval/verify_utils_caps.py`.
-
----
 
 ## License
 
