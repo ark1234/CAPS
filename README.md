@@ -1,13 +1,10 @@
 # CAPS: Cascaded Adaptive Pairwise Selection for Efficient Parallel Reasoning
 
-Anonymous code release accompanying the NeurIPS 2026 submission
-*"CAPS: Cascaded Adaptive Pairwise Selection for Efficient Parallel Reasoning"*.
+**ICLR 2027** · [Paper on arXiv](https://arxiv.org/abs/2605.15513) · [Quick start](#quick-start) · [Citation](#citation)
 
-> This repository is anonymized for double-blind review. It bundles the CAPS
-> implementation, the baselines used in the paper (Pass@1, Self-Consistency
-> majority voting, pointwise verification, and pairwise Swiss-tournament
-> verification), and the scripts to reproduce all reported numbers on
-> LiveCodeBench-v5/v6, CodeContests, AIME 2025, and HMMT Feb 2025.
+Fangzhou Lin, Shuo Xing, Peiran Li, Siyuan Yang, Qianwen Ge, Kazunori Yamada, Ziming Zhang, Haichong Zhang, and Zhengzhong Tu
+
+This repository contains the official CAPS implementation, baselines, and scripts to reproduce the experiments on LiveCodeBench v5 and v6, CodeContests, AIME 2025, and HMMT February 2025.
 
 ---
 
@@ -219,8 +216,15 @@ accordingly, so the same scripts run on 1 / 2 / 4 / 8 GPU machines.
 
 
 
-## License
+## Citation
 
-This anonymous release is provided for the sole purpose of NeurIPS 2026
-peer review. Author identity, license, and acknowledgements will be added on
-de-anonymization.
+If you use CAPS in your research, please cite our paper.
+
+```bibtex
+@article{lin2026caps,
+  title={{CAPS}: Cascaded Adaptive Pairwise Selection for Efficient Parallel Reasoning},
+  author={Lin, Fangzhou and Xing, Shuo and Li, Peiran and Yang, Siyuan and Ge, Qianwen and Yamada, Kazunori and Zhang, Ziming and Zhang, Haichong and Tu, Zhengzhong},
+  journal={arXiv preprint arXiv:2605.15513},
+  year={2026}
+}
+```
